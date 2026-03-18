@@ -1,6 +1,6 @@
-package ma.fst.amine.repository;
+package ma.fst.ma.repository;
 
-import ma.fst.amine.entity.User;
+import ma.fst.ma.entity.User;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.stereotype.Repository;
 

@@ -1,8 +1,8 @@
-package ma.fst.amine.controller;
+package ma.fst.ma.controller;
 
 import jakarta.validation.Valid;
-import ma.fst.amine.entity.User;
-import ma.fst.amine.repository.UserRepository;
+import ma.fst.ma.entity.User;
+import ma.fst.ma.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

@@ -1,4 +1,4 @@
-package ma.fst.amine.entity;
+package ma.fst.ma.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

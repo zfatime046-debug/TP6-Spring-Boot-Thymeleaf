@@ -27,8 +27,8 @@ Une application web pédagogique de gestion des utilisateurs développée avec *
 ---
 
 ## 🏗️ Architecture MVC
+<img width="597" height="741" alt="image" src="https://github.com/user-attachments/assets/d002af5a-8032-4669-a050-7e472e633360" />
 
-<img width="388" height="793" alt="structure" src="https://github.com/user-attachments/assets/72c74c79-8445-4a26-b079-76c78df800c5" />
 
 
 ---
@@ -61,7 +61,10 @@ Ce projet a pour but d'illustrer de manière simple et concrète :
 ## Video d'affichage
 
 
-https://github.com/user-attachments/assets/4fa5ea08-ee4b-4557-9ae2-37271bb96ff1
+https://github.com/user-attachments/assets/183c13dc-07e7-495d-aa66-a847133dd7f3
+
+
+
 
 ---
 
